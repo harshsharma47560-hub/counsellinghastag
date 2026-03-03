@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>School Counselling</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f9f9;
+      color: #333;
+    }
+    header {
+      background: #4CAF50;
+      color: white;
+      padding: 15px;
+      text-align: center;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      background: #388e3c;
+    }
+    nav a {
+      color: white;
+      padding: 10px 20px;
+      text-decoration: none;
+    }
+    nav a:hover {
+      background: #2e7d32;
+    }
+    section {
+      padding: 40px;
+      text-align: center;
+    }
+    .hero {
+      background: #e8f5e9;
+      padding: 60px 20px;
+    }
+    .btn {
+      background: #4CAF50;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      cursor: pointer;
+      margin-top: 15px;
+    }
+    .services {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+    .card {
+      background: white;
+      padding: 20px;
+      margin: 10px;
+      width: 250px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    form input, form textarea {
+      width: 80%;
+      padding: 10px;
+      margin: 10px 0;
+    }
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>School Counselling</h1>
+  <p>Helping Students Grow Mentally & Academically</p>
+</header>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#services">Services</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="home" class="hero">
+  <h2>Welcome to Our Counselling Center</h2>
+  <p>We support students in managing stress, improving focus, and making better career decisions.</p>
+  <button class="btn" onclick="scrollToContact()">Book Appointment</button>
+</section>
+
+<section id="about">
+  <h2>About Counsellor</h2>
+  <p>Certified school counsellor with experience in student mental health, career guidance, and emotional support.</p>
+</section>
+
+<section id="services">
+  <h2>Our Services</h2>
+  <div class="services">
+    <div class="card">
+      <h3>Academic Stress</h3>
+      <p>Helping students manage exam pressure and improve focus.</p>
+    </div>
+    <div class="card">
+      <h3>Career Guidance</h3>
+      <p>Guidance for choosing the right career path.</p>
+    </div>
+    <div class="card">
+      <h3>Mental Health</h3>
+      <p>Support for anxiety, stress, and emotional challenges.</p>
+    </div>
+    <div class="card">
+      <h3>Parent Counselling</h3>
+      <p>Helping parents support their child's growth.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Book Appointment</h2>
+  <form onsubmit="submitForm(event)">
+    <input type="text" placeholder="Your Name" required><br>
+    <input type="email" placeholder="Your Email" required><br>
+    <textarea placeholder="Your Message" required></textarea><br>
+    <button class="btn" type="submit">Submit</button>
+  </form>
+  <p id="response"></p>
+</section>
+
+<footer>
+  <p>© 2026 School Counselling | All Rights Reserved</p>
+</footer>
+
+<script>
+  function scrollToContact() {
+    document.getElementById("contact").scrollIntoView({ behavior: "smooth" });
+  }
+
+  function submitForm(event) {
+    event.preventDefault();
+    document.getElementById("response").innerText = "Thank you! We will contact you soon.";
+  }
+</script>
+
+</body>
+</html>
